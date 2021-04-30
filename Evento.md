@@ -53,4 +53,4 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes
   
-  - speed * (número decimal): velocidad en kilometros por hora a la que se encuentra el elemento en el momento que envía el evento
+  - speed * (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
