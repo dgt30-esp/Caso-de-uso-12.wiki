@@ -25,6 +25,8 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   }
   ```
   
+  **\* = Campo requerido**
+  
   - companyId * (texto): CN del certificado
   
   - actionId * (texto): Identificador único del evento
@@ -39,9 +41,9 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - timestamp * (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC
   
-  - lon * (número decimal): longitud de coordenadas donde se ha generado el evento
+  - lon * (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
-  - lat * (número decimal): latitud de coordenadas donde se ha generado el evento
+  - lat * (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
   - vehicleTypeId* (número entero): identificador del tipo de vehículo. Posibles valores en /vehicleTypes
   
@@ -51,6 +53,4 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes
   
-  - speed * (número decimal): velocidad a la que se encuentra el elemento en el momento que envía el evento
-
-***Campo requerido**
+  - speed * (número decimal): velocidad en kilometros por hora a la que se encuentra el elemento en el momento que envía el evento
