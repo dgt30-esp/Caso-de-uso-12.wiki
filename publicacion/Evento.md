@@ -20,7 +20,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
       "vehicleTypeId": 1,
       "informationQualityId": 1,
       "deviceTypeId": 1,
-  "deviceUseTypeId": 1,
+      "deviceUseTypeId": 1,
       "speed": 120
   }
   ```
