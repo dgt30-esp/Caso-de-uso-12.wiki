@@ -12,7 +12,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
   [
       {
           "id": 1,
-          "name": "Vehiculo grandes dimensiones"
+          "name": "Vehiculo grandes dimensiones"
       }
   ]
   ```
