@@ -54,3 +54,17 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes
   
   - speed * (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
+
+#### Requisitos
+
+Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes requisitos al contenido de los mensajes:
+
+- La posición geográfica debe estar contenida en el territorio español
+
+- La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
+
+- Dada la criticidad de esta información, se requerirá que los eventos se generen desde el momento en que los trabajadores entren en la zona de riesgo, y se dejen de enviar cuando salgan de la misma
+
+- Se requiere una antigüedad máxima de 15 segundos con respecto a la hora UTC
+
+- Se estima una frecuencia de refresco de 15 segundos para carreteras con velocidad máxima de 120 km/h y de 20 segundos para carreteras de velocidad máxima de menos o igual a 90 km/h desde el momento de entrada, y durante toda la estancia dentro de la zona de riesgo de la carretera
