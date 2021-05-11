@@ -10,15 +10,13 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   {
       "companyId": "v2client.acme.com",
       "actionId": "CLI_235",
-      "dgtId": "DGT_10928",
-      "dgtSecurityId": "DGT_SEC_18293",
       "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
       "beaconTypeId": 1,
       "timestamp": "2021-03-15T13:34:00.000",
       "lon": -3.45368,
       "lat": 40.36586,
       "vehicleTypeId": 1,
-      "informationQualityId": 1,
+      "hdop": 1,
       "deviceTypeId": 1,
       "deviceUseTypeId": 1,
       "speed": 120
@@ -30,10 +28,6 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   - companyId * (texto): CN del certificado
   
   - actionId * (texto): Identificador único del evento
-  
-  - dgtId (texto)
-  
-  - dgtSecurityId (texto)
   
   - beaconId * (texto): identificador único de la baliza (por ejemplo, la MAC)
   
@@ -47,7 +41,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - vehicleTypeId* (número entero): identificador del tipo de vehículo. Posibles valores en /vehicleTypes
   
-  - informationQualityId * (número entero): identificador del tipo de calidad de la información. Posibles valores en /informationQualities
+  - hdop * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
   - deviceTypeId * (número entero): identificador del tipo de dispositivo desde el que se envía la información. Posibles valores en /deviceTypes
   
