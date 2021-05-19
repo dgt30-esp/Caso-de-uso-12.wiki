@@ -24,11 +24,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   **\* = Campo requerido**
   
-  - 
-  
   - actionId * (texto): Identificador único del evento
-  
-  - beaconId * (texto): identificador único de la baliza (por ejemplo, la MAC)
   
   - beaconTypeId * (número entero): identificador del tipo de baliza. Posibles valores en /beaconTypes
   
