@@ -1,5 +1,13 @@
 El **caso de uso 12** está dedicado a la información relativa a la protección en tiempo real de obreros que realizan actuaciones de conservación en las carreteras.
 
+Recepción y publicación de datos relativos al posicionamiento en tiempo real de:
+
+- Operarios de mantenimiento
+
+- Vehículos de obras y mantenimiento que se encuentran en las vías
+
+Esta información podrá ser enviada a la plataforma DGT 3.0 o bien por dispositivos IoT o bien por Apps que se puedan utilizar para posicionar estos elementos en la vía.
+
 Todas las peticiones que se realicen a la API deben ser enviadas a la
 siguiente URL (URL base):
 
