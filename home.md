@@ -39,6 +39,6 @@ El protocolo admite un único patrón de mensajería, el patrón **Publicar-Susc
 
 La suscripción al servicio de este caso de uso deberá ser mediante el tópico:
 
-> usecase5/events
+> usecase12/events
 
 Ver más información y un ejemplo de conexión [aquí](https://gitlab.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
