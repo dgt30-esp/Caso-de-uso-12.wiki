@@ -12,7 +12,19 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
   [
       {
           "id": 1,
-          "name": "Vehiculo grandes dimensiones"
+          "name": "Start"
+      },
+      {
+          "id": 2,
+          "name": "End"
+      },
+      {
+          "id": 3,
+          "name": "Intermediate"
+      },
+      {
+          "id": 4,
+          "name": "Unique"
       }
   ]
   ```
@@ -30,6 +42,14 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       {
           "id": 1,
           "name": "Baliza"
+      },
+      {
+          "id": 2,
+          "name": "Chaleco"
+      },
+      {
+          "id": 3,
+          "name": "Cono"
       }
   ]
   ```
@@ -47,6 +67,10 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       {
           "id": 1,
           "name": "Worker"
+      },
+      {
+          "id": 2,
+          "name": "Vehicle"
       }
   ]
   ```
@@ -64,6 +88,10 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       {
           "id": 1,
           "name": "Car"
+      },
+      {
+          "id": 2,
+          "name": "Motorbike"
       }
   ]
   ```
