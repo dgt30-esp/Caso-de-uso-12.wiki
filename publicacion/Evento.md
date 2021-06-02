@@ -28,7 +28,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - beaconId * (texto): identificador único de la baliza (por ejemplo, la MAC)
   
-  - beaconTypeId * (número entero): identificador del tipo de baliza. Posibles valores en /beaconTypes
+  - beaconTypeId * (número entero): identificador del tipo de baliza. Posibles valores en /beaconTypes. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique
   
   - timestamp * (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
   
@@ -36,13 +36,13 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - lat * (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
-  - vehicleTypeId* (número entero): identificador del tipo de vehículo. Posibles valores en /vehicleTypes
+  - vehicleTypeId* (número entero): identificador del tipo de vehículo. Posibles valores en /vehicleTypes. 1 = Car, 2 = Motorbike
   
   - hdop * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
-  - deviceTypeId * (número entero): identificador del tipo de dispositivo desde el que se envía la información. Posibles valores en /deviceTypes
+  - deviceTypeId * (número entero): identificador del tipo de dispositivo desde el que se envía la información. Posibles valores en /deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono
   
-  - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes
+  - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes. 1 = Worker, 2 = Vehicle
   
   - speed * (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
 
