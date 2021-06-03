@@ -6,7 +6,7 @@ Recepción y publicación de datos relativos al posicionamiento en tiempo real d
 
 - Vehículos de obras y mantenimiento que se encuentran en las vías
 
-Esta información podrá ser enviada a la plataforma DGT 3.0 o bien por dispositivos IoT o bien por Apps que se puedan utilizar para posicionar estos elementos en la vía.
+Esta información podrá ser enviada a la plataforma DGT 3.0 o bien por dispositivos de IoT o bien por Apps que se puedan utilizar para posicionar estos elementos en la vía.
 
 Todas las peticiones que se realicen a la API deben ser enviadas a la
 siguiente URL (URL base):
@@ -62,11 +62,11 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - beaconTypeId (número entero): identificador del tipo de baliza. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique
 
-- timestamp * (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
+- timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
 
-- lon * (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento
+- lon (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento
 
-- lat * (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
+- lat (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
 
 - vehicleTypeId (número entero): identificador del tipo de vehículo. 1 = Car, 2 = Motorbike
 
@@ -74,7 +74,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - deviceUseTypeId (número entero): identificador del tipo de uso del dispositivo que envía la información. 1 = Worker, 2 = Vehicle
 
-- speed * (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
+- speed (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
 
 - provinceId (número entero): identificador de la provincia donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
 
