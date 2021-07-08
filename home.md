@@ -8,10 +8,19 @@ Recepción y publicación de datos relativos al posicionamiento en tiempo real d
 
 Esta información podrá ser enviada a la plataforma DGT 3.0 o bien por dispositivos de IoT o bien por Apps que se puedan utilizar para posicionar estos elementos en la vía.
 
-Todas las peticiones que se realicen a la API deben ser enviadas a la
-siguiente URL (URL base):
+La plataforma cuenta con dos funcionalidades diferenciadas para la **publicación (envío)** y para la **suscripción (recepción)** de información. La primera es a través de una API REST y la segunda a través de un servicio MQTT en tiempo real.
 
-> https://use-case-12-in-dev.cmobility30.es:8443
+Tanto la funcionalidad de publicación como de suscripción requieren de certificados de acceso distintos que deben ser solicitados y suministrados por DGT 3.0. Estos certificados, de no haber sido solicitados ya, se deberán solicitar a *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
+
+A continuación se muestran las URLs con las que se accede a cada funcionalidad:
+
+| Modo        | URL                                         | Descripción                                                                                   |
+| ----------- | ------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| Publicación | https://use-case-12-dev.cmobility30.es:8443 | Actual endpoint del entorno de desarrollo que será **deshabilitado** a partir del 26 de julio |
+| Publicación | https://pre.cmobility30.es/use-case-12      | Endpoint del entorno de integración de clientes para la publicación                           |
+| Suscripción | mqtt://mqtt.pre.cmobility30.es:8883         | Endpoint del entorno de integración para la suscripción                                       |
+
+A continuación se describen las dos funcionalidades.
 
 ## Publicación
 
