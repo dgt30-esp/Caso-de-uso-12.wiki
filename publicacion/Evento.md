@@ -40,7 +40,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - hdop * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
-  - deviceTypeId * (número entero): identificador del tipo de dispositivo desde el que se envía la información. Posibles valores en /deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono
+  - deviceTypeId * (número entero): identificador del tipo de dispositivo desde el que se envía la información. Posibles valores en /deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono conectado
   
   - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes. 1 = Worker, 2 = Vehicle
   
@@ -59,3 +59,5 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 - Se requiere una antigüedad máxima de 15 segundos con respecto a la hora UTC
 
 - Se estima una frecuencia de refresco de 15 segundos para carreteras con velocidad máxima de 120 km/h y de 20 segundos para carreteras de velocidad máxima de menos o igual a 90 km/h desde el momento de entrada, y durante toda la estancia dentro de la zona de riesgo de la carretera
+
+- En el caso de que el tipo de dispositivo sea un cono conectado (deviceTypeId = 3), la frecuencia de envío de mensaje será de al menos 10 minutos
