@@ -114,7 +114,7 @@ Como se ha indicado anteriormente, todas las respuestas HTTP que no sean **200 �
 }
 ```
 
-*Esto no aplica para el **Caso de Uso 9 - Grúas**. La información relativa a los errores en ese caso se puede encontrar aquí.
+*Esto no aplica para el **Caso de Uso 9 - Grúas**.
 
 Estos errores tendrán tres categorías principales:
 
@@ -144,6 +144,10 @@ Estos errores tendrán tres categorías principales:
   | 10   | Event is marked as expired by timestamp                             |
   | 11   | Missing request header                                              |
   | 12   | Access denied role                                                  |
+  | 13   | There is an error in one or more elements of the list               |
+  | 14   | Cone use type must be Infraestructure                               |
+  | 15   | Cone vehicle type must be None                                      |
+  | 16   | Cone beacon type must be Unique                                     |
 
 En el caso de obtener un *error 3 - Missing required property* la respuesta obtenida tendrá un valor en el *message* que nos indicará los campos que faltan por enviar:
 
@@ -161,4 +165,4 @@ En el caso de obtener un *error 3 - Missing required property* la respuesta obte
   
   | Code | Message        |
   | ---- | -------------- |
-  | 13   | Internal error |
+  | 17   | Internal error |
