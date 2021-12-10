@@ -75,7 +75,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       {
           "id": 3,
           "name": "Infraestructure"
-      },
+      }
   ]
   ```
 
