@@ -40,11 +40,19 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - hdop * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
-  - deviceTypeId * (número entero): identificador del tipo de dispositivo desde el que se envía la información. Posibles valores en /deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono conectado
+  - deviceTypeId * (número entero): identificador del tipo de dispositivo desde el que se envía la información. Posibles valores en /deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono
   
   - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes. 1 = Worker, 2 = Vehicle
   
   - speed * (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
+
+<u>Nota:</u> En caso de que el tipo de dispositivo sea un cono (deviceType = 3), los siguientes campos deberán de tener valores determinados:
+
+- beaconType = 4
+
+- vehicleType = 0
+
+- deviceUseType = 3
 
 #### Requisitos
 

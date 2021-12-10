@@ -49,7 +49,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       },
       {
           "id": 3,
-          "name": "Cono conectado"
+          "name": "Cono"
       }
   ]
   ```
@@ -71,7 +71,11 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       {
           "id": 2,
           "name": "Vehicle"
-      }
+      },
+      {
+          "id": 3,
+          "name": "Infraestructure"
+      },
   ]
   ```
 
@@ -85,6 +89,10 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
   
   ```json
   [
+      {
+          "id": 0,
+          "name": "None"
+      },
       {
           "id": 1,
           "name": "Car"
