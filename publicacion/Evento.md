@@ -36,7 +36,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - lat * (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
-  - vehicleTypeId* (número entero): identificador del tipo de vehículo. Posibles valores en /vehicleTypes. 1 = Car, 2 = Motorbike
+  - vehicleTypeId* (número entero): identificador del tipo de vehículo. Posibles valores en /vehicleTypes. 1 = Car, 2 = Asfatadora
   
   - hdop * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
