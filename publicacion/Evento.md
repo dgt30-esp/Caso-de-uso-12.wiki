@@ -42,7 +42,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - deviceTypeId * (número entero): identificador del tipo de dispositivo desde el que se envía la información. Posibles valores en /deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono
   
-  - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes. 1 = Worker, 2 = Vehicle, 3 = Infraestructure
+  - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes. 1 = Worker, 2 = Vehicle, 3 = Infrastructure
   
   - speed * (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
 
@@ -52,7 +52,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 
 - vehicleType = 0 (None)
 
-- deviceUseType = 3 (Infraestructure)
+- deviceUseType = 3 (Infrastructure)
 
 #### Requisitos
 
