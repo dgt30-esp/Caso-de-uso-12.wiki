@@ -82,11 +82,11 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - lat (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
 
-- vehicleTypeId (número entero): identificador del tipo de vehículo. 1 = Car, 2 = Motorbike
+- vehicleTypeId (número entero): identificador del tipo de vehículo. 0 = None, 1 = Car, 2 = Motorbike
 
 - deviceTypeId (número entero): identificador del tipo de dispositivo desde el que se envía la información. 1 = Baliza, 2 = Chaleco, 3 = Cono
 
-- deviceUseTypeId (número entero): identificador del tipo de uso del dispositivo que envía la información. 1 = Worker, 2 = Vehicle
+- deviceUseTypeId (número entero): identificador del tipo de uso del dispositivo que envía la información. 1 = Worker, 2 = Vehicle, 3 = Infrastruture
 
 - speed (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
 
