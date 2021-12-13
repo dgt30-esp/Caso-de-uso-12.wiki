@@ -36,23 +36,23 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - lat * (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
-  - vehicleTypeId* (número entero): identificador del tipo de vehículo. Posibles valores en /vehicleTypes. 1 = Car, 2 = Motorbike
+  - vehicleTypeId* (número entero): identificador del tipo de vehículo. Posibles valores en /vehicleTypes. 0 = None, 1 = Car, 2 = Motorbike
   
   - hdop * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
   - deviceTypeId * (número entero): identificador del tipo de dispositivo desde el que se envía la información. Posibles valores en /deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono
   
-  - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes. 1 = Worker, 2 = Vehicle
+  - deviceUseTypeId * (número entero): identificador del tipo de uso del dispositivo que envía la información. Posibles valores en /deviceUseTypes. 1 = Worker, 2 = Vehicle, 3 = Infraestructure
   
   - speed * (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
 
-<u>Nota:</u> En el caso de que el tipo de dispositivo sea un cono (deviceType = 3), los siguientes campos deberán de tener valores determinados:
+*<u>Nota:</u> En el caso de que el tipo de dispositivo sea un cono (deviceType = 3), los siguientes campos deberán de tener valores determinados:*
 
-- beaconType = 4
+- beaconType = 4 (Unique)
 
-- vehicleType = 0
+- vehicleType = 0 (None)
 
-- deviceUseType = 3
+- deviceUseType = 3 (Infraestructure)
 
 #### Requisitos
 
