@@ -48,8 +48,6 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 
 *<u>Nota:</u> En el caso de que el tipo de dispositivo sea un cono (deviceType = 3), los siguientes campos deberán de tener valores determinados:*
 
-- beaconType = 4 (Unique)
-
 - vehicleType = 0 (None)
 
 - deviceUseType = 3 (Infrastructure)
