@@ -1,4 +1,4 @@
-El **caso de uso 12** está dedicado a la información relativa a la protección en tiempo real de obreros que realizan actuaciones de conservación en las carreteras.
+El **caso de uso 12** está dedicado a la información relativa a la protección en tiempo real de obreros que realizan actuaciones de conservación en las carreteras. Este servicio incluye la información generada por los **Conos Conectados**  
 
 Recepción y publicación de datos relativos al posicionamiento en tiempo real de:
 
