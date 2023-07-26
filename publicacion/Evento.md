@@ -14,11 +14,12 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
       "timestamp": "2021-03-15T13:34:00.000Z",
       "lon": -3.45368,
       "lat": 40.36586,
-      "vehicleTypeId": 1,
+      "vehicleTypeId": 0,
       "hdop": 1,
-      "deviceTypeId": 1,
-      "deviceUseTypeId": 1,
-      "speed": 120
+      "deviceTypeId": 3,
+      "deviceUseTypeId": 3,
+      "speed": 0,
+      "eventTypeId": 1
   }
   ```
   
@@ -54,6 +55,10 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 - vehicleType = 0 (None)
 
 - deviceUseType = 3 (Infrastructure)
+
+- beaconTypeId = 1 (Start)
+
+- speed < 10
 
 #### Requisitos
 
