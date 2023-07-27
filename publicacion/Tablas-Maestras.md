@@ -103,3 +103,31 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       }
   ]
   ```
+#### Event Types
+
+- Method: GET
+
+- URL: {baseUrl}/masterTables/v1/**eventTypes**
+
+- Devuelve lista de elementos (id, name)
+  
+  ```json
+  [
+      {
+          "id": 1,
+          "name": "Encendido"
+      },
+      {
+          "id": 2,
+          "name": "Activado"
+      },
+      {
+          "id": 3,
+          "name": "Apagado"
+      },
+      {
+          "id": 4,
+          "name": "Apagado Forzado"
+      }
+  ]
+  ```
