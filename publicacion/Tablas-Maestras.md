@@ -103,7 +103,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       }
   ]
   ```
-#### Event Types
+#### Tipos de Evento
 
 - Method: GET
 
