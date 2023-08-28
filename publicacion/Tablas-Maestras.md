@@ -124,10 +124,6 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       {
           "id": 3,
           "name": "Apagado"
-      },
-      {
-          "id": 4,
-          "name": "Apagado Forzado"
       }
   ]
   ```
