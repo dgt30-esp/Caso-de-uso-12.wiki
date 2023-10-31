@@ -49,9 +49,9 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 > ~~usecase12/events~~
 
-~~En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
+~~En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:~~
 
-```json
+~~```json
 ​​​​​​​​{
     "actionId": "CLI_235",
     "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
