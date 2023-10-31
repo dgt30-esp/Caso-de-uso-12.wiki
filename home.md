@@ -93,6 +93,11 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 Como se ha indicado anteriormente, todas las respuestas HTTP que no sean **200 – OK**, se pueden considerar **inválidas**. El formato de la respuesta de error es como el siguiente ejemplo:
 
 ```json
+{
+    "status": 401,
+    "code": 1,
+    "message": "User not found or valid"
+}
 ```
 
 \*Esto no aplica para el **Caso de Uso 9 - Grúas**.
@@ -133,6 +138,11 @@ Estos errores tendrán tres categorías principales:
 En el caso de obtener un _error 3 - Missing required property_ la respuesta obtenida tendrá un valor en el _message_ que nos indicará los campos que faltan por enviar:
 
 ```json
+{
+    "status": 400,
+    "code": 3,
+    "message": "[deviceTypeId: must not be null, deviceUseTypeId: must not be null, informationQualityId: must not be null]"
+}
 ```
 
 #### Error de Servidor
