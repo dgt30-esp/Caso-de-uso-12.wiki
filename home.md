@@ -59,7 +59,6 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
     "timestamp": "2021-06-02T13:34:56.747Z",
     "lon": -4.304818,
     "lat": 41.312456,
-    "eventTypeId": 1,
     "speed": 85,
     "eventTypeId": 1
     "provinceId": 40,
