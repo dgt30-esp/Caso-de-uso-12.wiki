@@ -37,15 +37,15 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 > [Evento](publicacion/Evento)
 
-## Suscripción
+## ~~Suscripción~~
 
-Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:
+~~Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:~~
 
-**MQTT (MQ Telemetry Transport)** es un protocolo de mensajería que se usa como un método simple y liviano para transferir datos hacia/desde dispositivos de baja potencia.
+**~~MQTT (MQ Telemetry Transport)~~** ~~es un protocolo de mensajería que se usa como un método simple y liviano para transferir datos hacia/desde dispositivos de baja potencia.~~
 
-El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir**: cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.
+~~El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir**: cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.~~
 
-La suscripción al servicio de este caso de uso deberá ser mediante el tópico:
+~~La suscripción al servicio de este caso de uso deberá ser mediante el tópico~~:
 
 > usecase12/events
 
