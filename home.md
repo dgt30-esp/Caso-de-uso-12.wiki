@@ -69,20 +69,20 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 }​​​​​​​​
 ```
 
-~~- actionId (texto): Identificador único del evento~~
-- beaconId (texto): identificador único de la baliza (por ejemplo, la MAC)
-- beaconTypeId (número entero): identificador del tipo de baliza. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique
-- timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
-- lon (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento
-- lat (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
-- vehicleTypeId (número entero): identificador del tipo de vehículo. 0 = None, 1 = Car, 2 = Motorbike
-- deviceTypeId (número entero): identificador del tipo de dispositivo desde el que se envía la información. 1 = Baliza, 2 = Chaleco, 3 = Cono
-- deviceUseTypeId (número entero): identificador del tipo de uso del dispositivo que envía la información. 1 = Worker, 2 = Vehicle, 3 = Infrastruture
-- speed (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento
-- provinceId (número entero): identificador de la provincia donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
-- road (número entero): nombre oficial de la carretera donde se genera el evento
-- pk (número entero): punto kilométrico donde se genera el evento
-~~- direction (texto): dirección de la carretera donde se genera el evento. UP = Sentido ascendente, DOWN = Sentido descendente, UNKNOWN = Desconocido~~
+- ~~actionId (texto): Identificador único del evento~~
+- ~~beaconId (texto): identificador único de la baliza (por ejemplo, la MAC)~~
+- ~~beaconTypeId (número entero): identificador del tipo de baliza. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique~~
+- ~~timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC~~
+- ~~lon (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento~~
+- ~~lat (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento~~
+- ~~vehicleTypeId (número entero): identificador del tipo de vehículo. 0 = None, 1 = Car, 2 = Motorbike
+- deviceTypeId (número entero): identificador del tipo de dispositivo desde el que se envía la información. 1 = Baliza, 2 = Chaleco, 3 = Cono~~
+- ~~deviceUseTypeId (número entero): identificador del tipo de uso del dispositivo que envía la información. 1 = Worker, 2 = Vehicle, 3 = Infrastruture~~
+- ~~speed (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento~~
+- ~~provinceId (número entero): identificador de la provincia donde se genera el evento según el [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)~~
+- ~~road (número entero): nombre oficial de la carretera donde se genera el evento~~
+- ~~pk (número entero): punto kilométrico donde se genera el evento~~
+- ~~direction (texto): dirección de la carretera donde se genera el evento. UP = Sentido ascendente, DOWN = Sentido descendente, UNKNOWN = Desconocido~~
 
 Ver más información y un ejemplo de conexión [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
 
