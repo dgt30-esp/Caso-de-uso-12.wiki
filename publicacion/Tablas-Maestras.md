@@ -52,8 +52,8 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
           "name": "Cono"
       },
       {
-        "id": 4,
-        "name": "APP"
+          "id": 4,
+          "name": "APP"
       }
   ]
   ```
