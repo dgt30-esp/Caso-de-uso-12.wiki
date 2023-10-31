@@ -47,7 +47,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 ~~La suscripción al servicio de este caso de uso deberá ser mediante el tópico~~:
 
-> usecase12/events
+> ~~usecase12/events~~
 
 En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
 
