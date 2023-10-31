@@ -61,6 +61,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
     "lat": 41.312456,
     "eventTypeId": 1,
     "speed": 85,
+    "eventTypeId": 1
     "provinceId": 40,
     "road": "A-601",
     "pk": 64.73,
