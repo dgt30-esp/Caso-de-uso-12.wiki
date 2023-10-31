@@ -49,7 +49,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 > ~~usecase12/events~~
 
-En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
+~~En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
 
 ```json
 ​​​​​​​​{
@@ -67,7 +67,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
     "pk": 64.73,
     "direction": "UP"
 }​​​​​​​​
-```
+```~~
 
 - actionId (texto): Identificador único del evento
 - beaconId (texto): identificador único de la baliza (por ejemplo, la MAC)
