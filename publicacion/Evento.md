@@ -68,10 +68,4 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 
 - La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
 
-- Dada la criticidad de esta información, se requerirá que los eventos se generen desde el momento en que los trabajadores entren en la zona de riesgo, y se dejen de enviar cuando salgan de la misma
-
-- Se requiere una antigüedad máxima de 15 segundos con respecto a la hora UTC
-
-- Se estima una frecuencia de refresco de 15 segundos para carreteras con velocidad máxima de 120 km/h y de 20 segundos para carreteras de velocidad máxima de menos o igual a 90 km/h desde el momento de entrada, y durante toda la estancia dentro de la zona de riesgo de la carretera
-
-- En el caso de que el tipo de dispositivo sea un cono conectado (deviceTypeId = 3), la frecuencia de envío de mensaje será de al menos 10 minutos
+- En el caso de que el tipo de dispositivo sea un cono conectado (deviceTypeId = 3), la frecuencia de envío de mensaje será como máximo 10 minutos
