@@ -51,8 +51,8 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 ~~En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:~~
 
-~~```json
-​​​​​​​​{
+```json
+~~​​​​​​​​{
     "actionId": "CLI_235",
     "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
     "beaconTypeId": 1,
@@ -66,8 +66,8 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
     "road": "A-601",
     "pk": 64.73,
     "direction": "UP"
-}​​​​​​​​
-```~~
+}​​​​​​​​~~
+```
 
 - actionId (texto): Identificador único del evento
 - beaconId (texto): identificador único de la baliza (por ejemplo, la MAC)
