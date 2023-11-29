@@ -68,4 +68,9 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 
 - La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
 
+- Se establece a continuación el orden, cantidad y frecuencia de los mensajes:
+   1. Eventos de tipo **Encendido**, un único mensaje (opcional).
+   1. Eventos de tipo **Activado**, tantos mensajes cómo dure la actividad de la baliza con una frecuencia de 100 segundos entre mensajes.
+   1. Eventos de tipo **Apagado**, un único mensaje.
+
 - En el caso de que el tipo de dispositivo sea un cono conectado (deviceTypeId = 3), la frecuencia de envío de mensaje será como máximo 10 minutos
