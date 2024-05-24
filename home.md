@@ -27,15 +27,15 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Los detalles generales para realizar una petición:
 
-> [General · (cmobility30.es)](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
+> [General · (cmobility30.es)](https://github.com/dgt30-esp/General/wiki)
 
 - Los detalles de las tablas maestras y datos que pueden componer el evento:
 
-> [Tablas Maestras](publicacion/Tablas-Maestras)
+> [Tablas Maestras](https://github.com/dgt30-esp/Caso-de-uso-12/wiki/Tablas-Maestras)
 
 - Información relativa al evento que se debe enviar:
 
-> [Evento](publicacion/Evento)
+> [Evento](https://github.com/dgt30-esp/Caso-de-uso-12/wiki/Evento)
 
 ## ~~Suscripción~~
 
