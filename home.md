@@ -83,7 +83,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 - ~~pk (número entero): punto kilométrico donde se genera el evento~~
 - ~~direction (texto): dirección de la carretera donde se genera el evento. UP = Sentido ascendente, DOWN = Sentido descendente, UNKNOWN = Desconocido~~
 
-~~Ver más información y un ejemplo de conexión [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).~~
+~~Ver más información y un ejemplo de conexión [aquí](https://github.com/dgt30-esp/General/wiki/MQTT).~~
 
 ~~**Nota:** _La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo._~~
 
