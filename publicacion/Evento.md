@@ -19,7 +19,8 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
       "deviceTypeId": 3,
       "deviceUseTypeId": 3,
       "speed": 0,
-      "eventTypeId": 1
+      "eventTypeId": 1,
+      "beaconDown": false
   }
   ```
   
@@ -49,6 +50,8 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 
   - evenTypeId * : identificador del tipo de evento. Posibles valores 1 = Encendido, 2 = Activado, 3
 = Apagado
+
+  - beaconDown (boolean): permite saber si el cono se encuentra caído. Posibles valores: true (si está caído), false (si está levantado). Será un campo requerido para conos
 
 *<u>Nota:</u> En el caso de que el tipo de dispositivo sea un cono (deviceType = 3), los siguientes campos deberán de tener valores determinados:*
 
