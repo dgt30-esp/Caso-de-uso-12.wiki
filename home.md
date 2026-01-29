@@ -2,10 +2,10 @@ El **caso de uso 12** está dedicado a la información relativa a la protección
 
 Recepción y publicación de datos relativos al posicionamiento en tiempo real de:
 
-- Operarios de mantenimiento
-- Vehículos de obras y mantenimiento que se encuentran en las vías
+- Dispositivos conectados que comuniquen la realización de obras o señalización de 
+medidas de ordenación y gestión del tráfico que afecten a la vialidad ordinaria de la vía
 
-Esta información podrá ser enviada a la plataforma DGT 3.0 o bien por dispositivos de IoT o bien por Apps que se puedan utilizar para posicionar estos elementos en la vía.
+Esta información será enviada a la plataforma DGT 3.0 por dispositivo IoT que se puedan utilizar para posicionar estos elementos en la vía.
 
 La plataforma cuenta con la funcionalidad para la **publicación (envío)** de información a través de una API REST.
 
