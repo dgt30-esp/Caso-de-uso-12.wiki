@@ -46,8 +46,6 @@ Como se ha indicado anteriormente, todas las respuestas HTTP que no sean **200 �
 }
 ```
 
-\*Esto no aplica para el **Caso de Uso 9 - Grúas**.
-
 Estos errores tendrán tres categorías principales:
 
 #### Error de Autentificación
@@ -77,8 +75,6 @@ Estos errores tendrán tres categorías principales:
   | 12 | Permission denied. Role assigned to user missing |
   | 13 | There is an error in one or more elements of the list |
   | 14 | Cone use type must be Infraestructure |
-  | 15 | Cone vehicle type must be None |
-  | 16 | Cone beacon type must be Unique |
 
 
 En el caso de obtener un _error 3 - Missing required property_ la respuesta obtenida tendrá un valor en el _message_ que nos indicará los campos que faltan por enviar:
